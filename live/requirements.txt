@@ -1,0 +1,39 @@
+# ── WP Auto Blog — Python Dependencies ──────────────────────
+# Install with:
+#   pip install -r requirements.txt
+
+# RSS / Web scraping
+feedparser>=6.0.10
+trafilatura>=1.6.0
+newspaper3k>=0.2.8
+requests>=2.31.0
+lxml>=4.9.3
+lxml_html_clean>=0.1.0
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# NLP / ML
+scikit-learn>=1.3.0
+sentence-transformers>=2.2.2
+
+# Google Trends
+pytrends>=4.9.2
+
+# Transformers (BART + Phi-3)
+transformers>=4.40.0
+accelerate>=0.28.0
+torch>=2.0.0
+
+# Hugging Face model hub
+huggingface-hub>=0.22.0
+
+# Scheduler
+schedule>=1.2.0
+
+# NLTK
+nltk>=3.8.1
+
+# Optional: for newspaper3k on some systems
+Pillow>=9.0.0
